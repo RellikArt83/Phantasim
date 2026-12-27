@@ -1,0 +1,9 @@
+PHANTOM SURVEY AR — Imported mesh attribution
+
+Asset title: Cloth Ghost
+Author: ANDRE (https://sketchfab.com/andrey.sk)
+Source: https://sketchfab.com/3d-models/cloth-ghost-f4fc1cd448c04a809d106975cfa7011b
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+License text: https://creativecommons.org/licenses/by/4.0/
+
+The uploaded GLB is included unchanged in assets/cloth_ghost.glb. The standalone game embeds optimized geometry derived from both original material groups. Changes: baked scene transforms, normalization, reversed winding to accommodate the game coordinate convention, mesh decimation, vertex quantization, ghost-specific hood shaping and face opening, spectral translucency, procedural fabric movement, smoke/dissolve effects, dimmed inner body and a rasterized CPU fallback. The procedural face and volume are part of Phantom Survey AR.
